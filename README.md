@@ -28,7 +28,7 @@ If you remember just this:
 
 > How Bash searches commands using PATH
 
-![Preview](https://raw.githubusercontent.com/linuxteck/bash-path/main/path-preview.png)
+![Preview](https://github.com/linuxteck/bash-path-explained-command-lookup/blob/main/Bash-Part-2.png)
 
 ---
 
